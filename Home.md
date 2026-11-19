@@ -4,7 +4,9 @@
 
 <img width="1775" height="843" alt="DiagramaDominio1" src="https://github.com/user-attachments/assets/c38677f2-e6cf-4698-aed8-ad913a477c83" />
 
+
 ## Arquitectura hexagonal
+
 
 <img width="1466" height="1091" alt="DiagramaArquitecturaHexa" src="https://github.com/user-attachments/assets/aef08215-94e9-4b7f-951b-1d44273a9291" />
 
