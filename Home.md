@@ -24,9 +24,10 @@
 
 # Funcionalidad
 
-## JavaDoc
-
 ## SonarQube
+
+<img width="431" height="253" alt="Captura de pantalla 2026-11-19 151500" src="https://github.com/user-attachments/assets/245082e5-ce3f-45b6-888e-cf6274ca2325" />
 
 ## Video
 
+https://youtu.be/gQ-UpkBtdgQ
