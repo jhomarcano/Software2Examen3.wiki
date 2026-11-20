@@ -1,23 +1,22 @@
 # Diagrama de Arquitectura
 
-## Inicial
+## arquitectura1
 
 <img width="1775" height="843" alt="DiagramaDominio1" src="https://github.com/user-attachments/assets/c38677f2-e6cf-4698-aed8-ad913a477c83" />
 
 
-## Arquitectura hexagonal
+## arquitectura2
 
 
 <img width="1466" height="1091" alt="DiagramaArquitecturaHexa" src="https://github.com/user-attachments/assets/aef08215-94e9-4b7f-951b-1d44273a9291" />
 
 # Diagrama de Dominio
 
-## Inicial (Arquitectura Hexagonal)
-
+## dominio2
 <img width="1187" height="962" alt="DiagramaDominioHexagonal" src="https://github.com/user-attachments/assets/d9281848-fea1-4e2c-b3ef-7f5444e099d2" />
 
 
-## Patrones GoF
+## dominio3
 
 <img width="2920" height="2756" alt="DiagramaDominioPatrones" src="https://github.com/user-attachments/assets/75e75f2a-a588-493b-9c42-338670e3abac" />
 
@@ -30,7 +29,7 @@
 
 ## Video
 
--[Ver video en Youtube](https://youtu.be/gQ-UpkBtdgQ)
+-[Ver video en Youtube](https://youtu.be/AOfp2g-6qZw)
 
 # Documentos (Informes PDF)
 
