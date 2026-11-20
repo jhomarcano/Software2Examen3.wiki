@@ -30,4 +30,10 @@
 
 ## Video
 
-https://youtu.be/gQ-UpkBtdgQ
+-[Ver video en Youtube](https://youtu.be/gQ-UpkBtdgQ)
+
+# Documentos (Informes PDF)
+
+- [actividad1.pdf - Diagnóstico del diseño original(https://github.com/jhomarcano/Software2Examen3/blob/main/docs/actividad1.pdf)
+
+- [actividad3.pdf - Implementación de patrones GoF](https://github.com/jhomarcano/Software2Examen3/blob/main/docs/actividad3.pdf)
